@@ -24,7 +24,7 @@ Swell calls the charge to authorize and to capture, following the store's captur
 
 ### Saved card charges
 
-When there is no usable authorization, the saved card is charged with a new Razorpay payment: subscription renewals, **Charge order**, and an authorization that does not match the order. These charges take longer than Swell allows a payment hook, so the payment shows **Pending** and is completed a few seconds later by a workflow. A sweep every 30 minutes completes any that are left.
+When there is no usable authorization, the saved card is charged with a new Razorpay payment: subscription renewals, **Charge order**, and an authorization that does not match the order. These charges take longer than Swell allows a payment hook, so the payment shows **Pending** and is completed a few seconds later by a workflow. A sweep every hour completes any that are left.
 
 - **Where you see it:** the order's transactions (**Pending**, then **Paid**), and **Workflow runs** in the dashboard.
 - **Built with:** `card-charge` (answers `async: true`), the workflow `card-charge-finish`, the cron `card-charge-sweep`.

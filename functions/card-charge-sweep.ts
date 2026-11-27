@@ -4,7 +4,7 @@ import { getRazorpay } from './lib/settings';
 
 export const config: SwellConfig = {
   description: 'Finish the saved card charges whose workflow failed or was stopped',
-  cron: { schedule: '*/30 * * * *' },
+  cron: { schedule: '20 * * * *' },
 };
 
 const MINUTE = 60 * 1000;
