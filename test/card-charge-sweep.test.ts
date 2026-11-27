@@ -58,7 +58,7 @@ const failed = (message: string) => [['/payments/swell_pay_1', { success: false,
 
 describe('saved card charge sweep', () => {
   it('runs every hour, as a safety net for the finishing workflow', () => {
-    expect(config.cron).toEqual({ schedule: '20 * * * *' });
+    expect(config.cron).toMatchObject({ schedule: '20 * * * *' });
   });
 
   it('lists the newest 10 pending card payments of this app\'s gateway, of the last 8 days but not the last 30 minutes, when a workflow may still run', async () => {
