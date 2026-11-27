@@ -98,3 +98,7 @@ swell logs --type workflow --app=.       # card-charge-finish steps
 
 - Workflows run only after `swell app push`, not under `swell app dev`, so a saved card charge stays **Pending** there.
 - `swell app push` exits successfully even when a file fails; read its output.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
